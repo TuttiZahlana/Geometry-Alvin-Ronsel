@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dash World</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0a0a0a;
+            color: #fff;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1, h2 {
+            text-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff;
+        }
+
+        .gd-box {
+            border: 4px solid #00eaff;
+            padding: 20px;
+            margin: 30px auto;
+            width: 70%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #00eaff;
+            background: #111;
+        }
+
+        .icon {
+            width: 120px;
+            margin: 10px;
+            filter: drop-shadow(0 0 10px #00eaff);
+        }
+
+        .pulse {
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="pulse">⚡ Dash World ⚡</h1>
+    <p>A fan‑made Geometry Dash–style world.  
+    Neon. Speed. Blocks. Vibes.</p>
+
+    <div class="gd-box">
+        <h2>Zoink Icon</h2>
+        <img class="icon" src="https://static.wikia.nocookie.net/geometry-dash/images/0/0a/Icon001.png">
+        <p>The Zoink cube — glowing and clean.</p>
+    </div>
+
+    <div class="gd-box">
+        <h2>About</h2>
+        <p>Dash World is a mini showcase inspired by Geometry Dash.  
+        Jump, fly, and survive neon levels.  
+        Pure rhythm energy.</p>
+    </div>
+
+    <div class="gd-box">
+        <h2>Features</h2>
+        <p>⭐ Neon blocks</p>
+        <p>⭐ Dash pads</p>
+        <p>⭐ Jump rings</p>
+        <p>⭐ Pulse effects</p>
+        <p>⭐ Smooth animations</p>
+    </div>
+
+    <div class="gd-box">
+        <h2>Just for Fun</h2>
+        <p>This site is not linked to Roblox or Discord.  
+        It’s just a cool GD‑style page you can show or use.</p>
+    </div>
+
+</body>
+</html>
